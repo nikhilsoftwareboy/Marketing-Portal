@@ -19,9 +19,15 @@
                         <x-nav-link :href="route('affiliate.dashboard')" :active="request()->routeIs('affiliate.dashboard')">
                             {{ __('Affiliate View') }}
                         </x-nav-link>
+                        <x-nav-link :href="route('affiliate.payments')" :active="request()->routeIs('affiliate.payments')">
+                            {{ __('System Ledgers') }}
+                        </x-nav-link>
                     @else
                         <x-nav-link :href="route('affiliate.dashboard')" :active="request()->routeIs('affiliate.dashboard')">
                             {{ __('Affiliate Dashboard') }}
+                        </x-nav-link>
+                        <x-nav-link :href="route('affiliate.payments')" :active="request()->routeIs('affiliate.payments')">
+                            {{ __('Payments') }}
                         </x-nav-link>
                     @endif
                 </div>
@@ -83,9 +89,15 @@
                 <x-responsive-nav-link :href="route('affiliate.dashboard')" :active="request()->routeIs('affiliate.dashboard')">
                     {{ __('Affiliate View') }}
                 </x-responsive-nav-link>
+                <x-responsive-nav-link :href="route('affiliate.payments')" :active="request()->routeIs('affiliate.payments')">
+                    {{ __('System Ledgers') }}
+                </x-responsive-nav-link>
             @else
                 <x-responsive-nav-link :href="route('affiliate.dashboard')" :active="request()->routeIs('affiliate.dashboard')">
                     {{ __('Affiliate Dashboard') }}
+                </x-responsive-nav-link>
+                <x-responsive-nav-link :href="route('affiliate.payments')" :active="request()->routeIs('affiliate.payments')">
+                    {{ __('Payments') }}
                 </x-responsive-nav-link>
             @endif
         </div>

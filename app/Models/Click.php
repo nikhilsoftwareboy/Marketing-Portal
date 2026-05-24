@@ -10,12 +10,16 @@ class Click extends Model
         'affiliate_link_id',
         'ip_address',
         'clicked_at',
+        'device',
+        'browser',
+        'is_suspicious',
     ];
 
     protected function casts(): array
     {
         return [
             'clicked_at' => 'datetime',
+            'is_suspicious' => 'boolean',
         ];
     }
 
